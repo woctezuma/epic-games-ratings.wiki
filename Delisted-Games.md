@@ -1,5 +1,5 @@
 The following games have ratings,
-but they do not appear in the rankings
+but they do not appear in the ranking
 because they were delisted from the store.
 
 |Game slug|Sandbox ID|
